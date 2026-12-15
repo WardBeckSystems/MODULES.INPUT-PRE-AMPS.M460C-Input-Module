@@ -13,8 +13,8 @@ _(2) Ward Beck M460C Input Modules Mic or Line w/ Equalizer 70s?_
 
 Here are 2 (that's two) Ward Beck input channels, probably removed at some time in the past from a console. They are Mic or Line input, featuring an extensive Equalizer.  Ward Beck gear sounds excellent,  the equal of many more fetishy pieces of gear. We also have listed a WB limiter on reverb ; check it out.  These modules are as pictured, and will require wiring, etc.
 
-![M460C - Input Module - 97277308 - 01.jpg](<M460C - Input Module - 97277308 - 01.jpg>)
-![M460C - Input Module - 97277308 - 02.jpg](<M460C - Input Module - 97277308 - 02.jpg>)
-![M460C - Input Module - 97277308 - 03.jpg](<M460C - Input Module - 97277308 - 03.jpg>)
-![M460C - Input Module - 97277308 - 04.jpg](<M460C - Input Module - 97277308 - 04.jpg>)
-![M460C - Input Module - 97277308 - 05.jpg](<M460C - Input Module - 97277308 - 05.jpg>)
+![M460C - Input Module - 97277308 - 01.jpg](<97277308 - 01.jpg>)
+![M460C - Input Module - 97277308 - 02.jpg](<97277308 - 02.jpg>)
+![M460C - Input Module - 97277308 - 03.jpg](<97277308 - 03.jpg>)
+![M460C - Input Module - 97277308 - 04.jpg](<97277308 - 04.jpg>)
+![M460C - Input Module - 97277308 - 05.jpg](<97277308 - 05.jpg>)

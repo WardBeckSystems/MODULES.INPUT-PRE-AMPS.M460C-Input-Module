@@ -12,9 +12,9 @@ _Ward Beck M460C Equalizer Module, Sounds Great, Good Condition_
 
 Ward Beck M460C Equalizer Module, Sounds Great, Good Condition. ward beck m460c equalizer module is in nice condition and sounds great. was not used very much. as is no returns or refunds ward beck m460c equalizer module is in nice condition and sounds great. was not used very much. as is no returns or refunds
 
-![M460C - Input Module - 227402421872 - 01.jpg](<M460C - Input Module - 227402421872 - 01.jpg>)
-![M460C - Input Module - 227402421872 - 02.jpg](<M460C - Input Module - 227402421872 - 02.jpg>)
-![M460C - Input Module - 227402421872 - 03.jpg](<M460C - Input Module - 227402421872 - 03.jpg>)
-![M460C - Input Module - 227402421872 - 04.jpg](<M460C - Input Module - 227402421872 - 04.jpg>)
-![M460C - Input Module - 227402421872 - 05.jpg](<M460C - Input Module - 227402421872 - 05.jpg>)
-![M460C - Input Module - 227402421872 - 06.jpg](<M460C - Input Module - 227402421872 - 06.jpg>)
+![M460C - Input Module - 227402421872 - 01.jpg](<227402421872 - 01.jpg>)
+![M460C - Input Module - 227402421872 - 02.jpg](<227402421872 - 02.jpg>)
+![M460C - Input Module - 227402421872 - 03.jpg](<227402421872 - 03.jpg>)
+![M460C - Input Module - 227402421872 - 04.jpg](<227402421872 - 04.jpg>)
+![M460C - Input Module - 227402421872 - 05.jpg](<227402421872 - 05.jpg>)
+![M460C - Input Module - 227402421872 - 06.jpg](<227402421872 - 06.jpg>)
