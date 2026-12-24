@@ -4,7 +4,7 @@
 
 ## M460+M460C - Input Module - 167593856671
 
-**SOLD** · $550.00 · 2026|59-12-13 · Dover, Delaware, US · [details](<M460 - 167593856671/item.md>)
+**SOLD** · $550.00 · 2026|59-12-21 · Dover, Delaware, US · [details](<M460 - 167593856671/item.md>)
 
 <a href="M460%20-%20167593856671/167593856671%20-%2001.jpg"><img src="M460%20-%20167593856671/167593856671%20-%2001.jpg" width="200" alt="M460+M460C - Input Module - 167593856671 - 01.jpg"></a>
 <a href="M460%20-%20167593856671/167593856671%20-%2002.jpg"><img src="M460%20-%20167593856671/167593856671%20-%2002.jpg" width="200" alt="M460+M460C - Input Module - 167593856671 - 02.jpg"></a>
@@ -16,7 +16,7 @@ _and 2 more in [M460+M460C - Input Module - 167593856671](<M460 - 167593856671/>
 
 ## M460C - Input Module - 227402421872
 
-**LIVE** · $375.00 Buy It Now or Best Offer, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-06-24 · Allentown, Pennsylvania, US · [details](<M460C - 227402421872/item.md>)
+**LIVE** · US $375.00or Best Offer · 2026|59-12-19 · Allentown, Pennsylvania, US · [details](<M460C - 227402421872/item.md>)
 
 <a href="M460C%20-%20227402421872/227402421872%20-%2001.jpg"><img src="M460C%20-%20227402421872/227402421872%20-%2001.jpg" width="200" alt="M460C - Input Module - 227402421872 - 01.jpg"></a>
 <a href="M460C%20-%20227402421872/227402421872%20-%2002.jpg"><img src="M460C%20-%20227402421872/227402421872%20-%2002.jpg" width="200" alt="M460C - Input Module - 227402421872 - 02.jpg"></a>

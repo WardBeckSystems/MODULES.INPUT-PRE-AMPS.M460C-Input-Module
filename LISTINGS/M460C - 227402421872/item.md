@@ -1,12 +1,23 @@
 # M460C - Input Module - 227402421872
 
-**LIVE** · $375.00 Buy It Now or Best Offer, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-06-24 · Allentown, Pennsylvania, US
+**LIVE** · US $375.00or Best Offer · 2026|59-12-19 · Allentown, Pennsylvania, US
 
 _Ward Beck M460C Equalizer Module, Sounds Great, Good Condition_
 
 - Item: 227402421872
-- Seen on: eBay (PicClick)
+- Seen on: eBay, eBay (PicClick)
+- Condition: Used
+- Link: https://www.ebay.ca/itm/227402421872
 - Link: https://www.ebay.com/itm/227402421872
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 375.00 USD | LIVE |
+| 2026|59-12-19 | 541.16 CAD | LIVE |
+| 2026|59-12-22 | 538.99 CAD | LIVE |
+| 2026|59-12-23 | 538.05 CAD | LIVE |
 
 ## Description
 

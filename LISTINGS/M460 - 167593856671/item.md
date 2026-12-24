@@ -1,14 +1,15 @@
 # M460+M460C - Input Module - 167593856671
 
-**SOLD** · $550.00 · 2026|59-12-13 · Dover, Delaware, US
+**SOLD** · $550.00 · 2026|59-12-21 · Dover, Delaware, US
 
 _pair of vintage Ward Beck M460C M460-C preamp_
 
-- Item: 167593856671 (also 168924774031)
+- Item: 167593856671 (also 168924774031, 168941089667)
 - Seen on: eBay, eBay (PicClick)
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/167593856671
 - Link: https://www.ebay.com/itm/168924774031
+- Link: https://www.ebay.com/itm/168941089667
 
 ## Prices
 
@@ -16,6 +17,8 @@ _pair of vintage Ward Beck M460C M460-C preamp_
 |---|---|---|
 | 2025|58-06-18 | 550.00 USD | SOLD |
 | 2026|59-12-14 | 699.99 USD | LIVE |
+| 2026|59-12-22 | 699.99 USD | ENDED |
+| 2026|59-12-22 | 699.99 USD | LIVE |
 
 ## Description
 
